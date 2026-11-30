@@ -59,7 +59,7 @@
 
 ## 🔧 别人仓库里已合并的
 
-`buguoshixc/*` 之外，一共 **17 个已合并的 PR，分布在 5 个仓库**。第三列写归属方 —— 只看仓库名判断不出来后面是公司、基金会，还是一个人。
+`buguoshixc/*` 之外，一共 **16 个已合并的 PR，分布在 4 个仓库**。第三列写归属方 —— 只看仓库名判断不出来后面是公司、基金会，还是一个人。
 
 | 仓库 | ★ | 归属方 | 我合并的 |
 |---|---:|---|---:|
@@ -67,9 +67,8 @@
 | [open-artifact](https://github.com/JimLiu/open-artifact) | 831 | JimLiu — 个人项目 | **4** |
 | [SCUT_CS](https://github.com/AlexBybye/SCUT_CS) | 146 | AlexBybye — 个人项目 | 1 |
 | [dsh-os-suite](https://github.com/PerryLink/dsh-os-suite) | 4 | PerryLink — 个人项目 | 1 |
-| [2026_AI_Curling_Competition](https://github.com/Qiu-Zi-Shan/2026_AI_Curling_Competition) | 0 | Qiu-Zi-Shan — 个人项目 | 1 |
 
-在 Study-Mate 里做的是笔记的高亮与侧注、阅读端受控输入、导出泄漏守卫、旧工作区共享记忆迁移与 YAML 折行解析；在 open-artifact 里做的是 CI 与 Node 22/24 下的时间竞态修复。两个个位数★ 的也照列 —— 它们同样是已合并的工作。
+在 Study-Mate 里做的是笔记的高亮与侧注、阅读端受控输入、导出泄漏守卫、旧工作区共享记忆迁移与 YAML 折行解析；在 open-artifact 里做的是 CI 与 Node 22/24 下的时间竞态修复。那个 4★ 的也照列 —— 它同样是已合并的工作。
 
 ## 📄 全部仓库
 
