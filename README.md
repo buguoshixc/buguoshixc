@@ -4,8 +4,6 @@
 
 **华南理工大学（SCUT）计算机在读本科生 · 给 DeepSeek Harness / Antigravity 写插件，也写一些自己用得上的工具。**
 
-<sub>页面上的每个数字都标了测量日期；取数方式见页尾。</sub>
-
 </div>
 
 ---
@@ -18,14 +16,9 @@
 </p>
 
 > **[mooncalc](https://github.com/buguoshixc/mooncalc)** —— 用 MoonBit 写的 Excel 兼容公式引擎：**510 个注册函数＝498 已实现＋12 书面降级**、**14,872 / 14,872 条真实 Excel 答案键全过**、native 与 wasm-gc 双后端，[mooncakes.io 0.5.2](https://mooncakes.io/package/buguoshixc/mooncalc) 已发布。目标不是「能算几个公式」，而是算得和 Excel 一样 —— 所以测试集不是自己造的用例。
-
 四条线：**Antigravity / Claude Code 插件** —— 9 个自建仓库，覆盖外部代理编排、安全扫描、完成门禁、改动护栏、会话交接、极简约束、Jules 迁移、中文办公流与踩坑经验沉淀；**DeepSeek Harness 插件** —— 6 个自建仓库，覆盖推送、通知、讨论模式、推理等级、代码诊断与外部迁移；**MoonBit** —— 上面那个公式引擎；**顺手写的小工具** —— 每天自动采集校验 AI 优惠、Gemini 4 周期表速查与清理微信重复下载。
-
 和 DeepSeek、Google / Antigravity 或 Anthropic 均没有隶属关系，这些插件都是个人项目。
 
-## 📦 我在维护的东西
-
-四种不同的东西，不是一张安装清单。
 
 ### 🧮 公式引擎
 
@@ -85,17 +78,4 @@
 
 在 Study-Mate 里做的是笔记的高亮与侧注、阅读端受控输入、导出泄漏守卫、旧工作区共享记忆迁移与 YAML 折行解析，最近补了离线导出与 DSH 0.3 适配；在 open-artifacts 里做的是 CI 与 Node 22/24 下的时间竞态修复；在 agy-powertools 里做的是子代理的 Git worktree 隔离与 MCP 工具、更新与账号生命周期、Windows / Linux 兼容、SSH / WSL 远程链路与 Sidecar 界面修复；在 dsh-ops 里给 ops-ptc 预设补了指令文件候选、persona / compaction 覆盖并恢复官方核心行；在 deer-flow 里修了继承线程的已查看图片路径重绑定，以及 MCP 冷交接时对既有 reset 标记的处理；在 agentscope 里修了 RAG 解析合并 PPT 表格时跳过被覆盖的单元格。4★ 的 dsh-os-suite 也照列 —— 它同样是已合并的工作。
 
-## 📄 全部仓库
 
-<details>
-<summary><b>21 个自建仓库 + 9 个 fork</b></summary>
-
-自建：`mooncalc` · `agent-commander` · `agy-powertools-mods-auto-skill` · `plugin-xray` · `proof-gate` · `blast-radius` · `handoff-note` · `no-bloat` · `jules-lifeboat` · `cn-office-flows` · `dsh-push` · `dsh-notify` · `dsh-discuss-mode` · `dsh-thinking-effort` · `dsh-doctor` · `deepseek-harness-external-migration` · `ai-deals-aggregator` · `gemini-info` · `vibe-check` · `wechat-cleaner` · `ego-lite-bing-search`
-
-Fork（只往上游提，不当作自己的作品）：`open-artifact` · `Study-Mate` · `dsh-os-suite` · `dsh-ops` · `SCUT_CS_temporary` · `agy-powertools` · `agentscope` · `deer-flow` · `Step-Code`
-
-</details>
-
----
-
-*每个数字怎么来的：`repos` / `stars` 取自 GitHub REST API（`/users/buguoshixc`、`/users/buguoshixc/repos`）；公开合并 PR 数取自 GitHub 贡献时间线（GraphQL `pullRequestContributions`），并逐仓核对 PR 的 `merged` 状态 —— Search API 会把 open-artifacts 的 4 个漏掉，不能只靠它；★ 为各仓库当前值。最后一次测量 **2026-12-17**。徽章只放能自动更新的字段，需要手工数的写成文字并带日期 —— 免得改了一处、忘了另一处。*
